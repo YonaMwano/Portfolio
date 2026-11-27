@@ -197,12 +197,49 @@
                         <p class="text-slate-300 mb-4">
                             {{ project.description }}
                         </p>
+                        {% if project.image %}
+                        <div class="mb-4">
+                            <img
+                                src="{{ url_for('static', filename='image/' + project.image) }}"
+                                alt="{{ project.title }}"
+                                class="img-fluid rounded-3 w-100"
+                                style="max-height: 220px; object-fit: cover;"
+                            >
+                        </div>
+                        {% endif %}
                         <a href="{{ project.link }}" class="btn btn-outline-light rounded-pill px-4" target="_blank" rel="noopener">
                             View Project <i class="fas fa-arrow-right ms-2"></i>
                         </a>
                     </div>
                 </div>
                 {% endfor %}
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Paper -->
+    <section id="research" class="py-20 bg-slate-900/70">
+        <div class="container">
+            <div class="text-center mb-12">
+                <p class="text-blue-400 uppercase tracking-[0.3em] text-sm">Research</p>
+                <h2 class="display-5 fw-bold">Published Research Paper</h2>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="glass project-card rounded-4 p-5">
+                        <div class="mb-4">
+                            <span class="badge bg-purple-500/20 text-purple-300 px-3 py-2 rounded-pill">Research Paper</span>
+                        </div>
+                        <h3 class="fs-3 fw-bold mb-3">AI-Powered Smart Tour Guide System for Tanzania Tourism</h3>
+                        <p class="text-slate-300 mb-4">
+                            Co-authored and developed a research-backed intelligent digital tour guide at Ruaha Catholic University designed to modernize and enhance visitor experiences across Tanzania. Published in the International Journal of Scientific Research in Multidisciplinary Studies, the system applies artificial intelligence to deliver automated destination insights, personalized travel recommendations, and real-time interactive assistance tailored to local tourist destinations, while evaluating the platform's practical usability and effectiveness within the Tanzanian tourism sector.
+                        </p>
+                        <a href="https://www.isroset.org/pub_paper/IJSRMS/1-ISROSET-IJSRMS-11136.pdf" class="btn btn-outline-light rounded-pill px-4" target="_blank" rel="noopener">
+                            Read Paper <i class="fas fa-file-pdf ms-2"></i>
+                        </a>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
