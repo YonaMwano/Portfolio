@@ -41,7 +41,7 @@ def home():
             "title": "Online Drafts — 10×10 International",
             "description": "A premium, mobile-first International Draughts arena with real-time multiplayer, CSS 3D board, challenge codes, bot opponents, majority capture and live clocks. Built for fast play on phones and reliable matches even with light connectivity.",
             "link": "https://agent-6ad788d08bf621689--unrivaled-mousse-762e09.netlify.app",
-            "image": "drafts.png"
+            "image": "draft.png"
         },
         
 
