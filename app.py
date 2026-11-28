@@ -74,7 +74,7 @@ def home():
             "title": "Universal POS — Point of Sale for Tanzanian Businesses",
             "description": "A full-stack Point of Sale platform built for shops across Tanzania, with fast selling, inventory and stock control, customer debts (madeni), multi-payment checkout including SonicPesa mobile money, role-based access, daily closing, and business reports. Designed for supermarkets, pharmacies, hardware stores, and minimarkets.",
             "link": "https://pos-system-rouge-nu.vercel.app",
-            "image": "universal-pos.jpg"
+            "image": "a.jpg"
         },
         {
             "title": "Inventory Management System",
@@ -86,7 +86,7 @@ def home():
             "title": "BOQ-CAD Tanzania",
             "description": "Professional Web-Based Architectural Plan Drawing & Construction Cost Estimator Built with pure PHP, MySQL, HTML, CSS, JavaScript, AJAX, Fabric.js, Tailwind CSS, Bootstrap 5 and MySQL.",
             "link": "https://artzone.page.gd",
-            "image": "boq-cad.jpg"
+            "image": "ab.jpg"
         },
         {
             "title": "careBot",
